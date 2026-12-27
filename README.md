@@ -7,6 +7,8 @@
 
 浅川泰輝（Taiki Asakawa）です。Webからモバイル、インフラまで作るエンジニアで、業務委託で受託開発をしています。
 
+**[経歴を見る（担当・技術で絞り込めます）](https://taikiasa.github.io/)** ／ [お問い合わせ](https://docs.google.com/forms/d/e/1FAIpQLSfYnH6ggktfsfrLOM3XIKJki1oLCwGxOam9pa8-KnaLPpj6IQ/viewform)
+
 技術記事は [Zenn](https://zenn.dev/taiki_asakawa) に書いています。
 
 ### つくっているもの
