@@ -1,4 +1,9 @@
-# Taiki Asakawa
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="Taiki Asakawa（浅川泰輝）: Web / Mobile / Infrastructure Engineer" src="./assets/header-light.svg" width="100%">
+</picture>
+</p>
 
 Webからモバイル、インフラまで作るエンジニアです。業務委託で受託開発をしています。
 
@@ -10,30 +15,31 @@ Webからモバイル、インフラまで作るエンジニアです。業務�
 
 ### 技術
 
-**AI / 音声**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LiveKit](https://img.shields.io/badge/LiveKit-111111?style=flat-square)
-![Pipecat](https://img.shields.io/badge/Pipecat-111111?style=flat-square)
+<table>
+<tr><th align="left" nowrap>AI / 音声</th><td>
+<img alt="Python" src="https://img.shields.io/badge/Python-21262d?style=for-the-badge&logo=python&logoColor=4B9CD3">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-21262d?style=for-the-badge&logo=fastapi&logoColor=14B8A6">
+<img alt="LiveKit" src="https://img.shields.io/badge/LiveKit-21262d?style=for-the-badge">
+<img alt="Pipecat" src="https://img.shields.io/badge/Pipecat-21262d?style=for-the-badge">
+</td></tr>
+<tr><th align="left" nowrap>Web</th><td>
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-21262d?style=for-the-badge&logo=typescript&logoColor=3E8EDE">
+<img alt="React" src="https://img.shields.io/badge/React-21262d?style=for-the-badge&logo=react&logoColor=61DAFB">
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-21262d?style=for-the-badge&logo=nextdotjs&logoColor=white">
+<img alt="Hono" src="https://img.shields.io/badge/Hono-21262d?style=for-the-badge&logo=hono&logoColor=FF7A3D">
+<img alt="NestJS" src="https://img.shields.io/badge/NestJS-21262d?style=for-the-badge&logo=nestjs&logoColor=F0506E">
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-21262d?style=for-the-badge&logo=springboot&logoColor=6DB33F">
+<img alt="Laravel" src="https://img.shields.io/badge/Laravel-21262d?style=for-the-badge&logo=laravel&logoColor=FF5A4F">
+</td></tr>
+<tr><th align="left" nowrap>モバイル</th><td>
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-21262d?style=for-the-badge&logo=flutter&logoColor=54C5F8">
+<img alt="Dart" src="https://img.shields.io/badge/Dart-21262d?style=for-the-badge&logo=dart&logoColor=40C4FF">
+</td></tr>
+<tr><th align="left" nowrap>インフラ</th><td>
+<img alt="AWS" src="https://img.shields.io/badge/AWS-21262d?style=for-the-badge">
+<img alt="Terraform" src="https://img.shields.io/badge/Terraform-21262d?style=for-the-badge&logo=terraform&logoColor=A67FE0">
+<img alt="Supabase" src="https://img.shields.io/badge/Supabase-21262d?style=for-the-badge&logo=supabase&logoColor=3FCF8E">
+</td></tr>
+</table>
 
-**Web**<br>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-
-**モバイル**<br>
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-**インフラ**<br>
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-
----
-
-<sub>仕事のコードはほとんどが非公開リポジトリにあります。</sub>
+<sub>仕事のコードはほとんどが非公開リポジトリにあります。ヘッダーの街並みは、1年分のコントリビューションから描いています。</sub>
